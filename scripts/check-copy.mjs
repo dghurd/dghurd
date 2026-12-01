@@ -112,9 +112,17 @@ if (!privacy.includes("Last updated: December 1, 2026")) failures.push("privacy 
 if (!privacy.includes("Cloudflare")) failures.push("privacy is missing the hosting note")
 if (!privacy.includes("https://cal.com/privacy")) failures.push("privacy is missing the Cal.com policy link")
 if (!privacy.includes('href="/book"')) failures.push("privacy is missing the book link")
-if (!terms.includes("independent consulting practice")) failures.push("terms is missing the independence statement")
-if (!terms.includes("confidentiality agreements, and intellectual property protections are always honored")) {
-  failures.push("terms is missing the confidentiality sentence")
+if (!terms.includes("An intro call does not start a project.")) {
+  failures.push("terms is missing the intro-call paragraph")
+}
+if (!terms.includes("Independence and intellectual property")) {
+  failures.push("terms is missing the independence heading")
+}
+if (!terms.includes("If these terms and a signed agreement differ, the signed agreement controls.")) {
+  failures.push("terms is missing the signed-agreement sentence")
+}
+if (!terms.includes("Work product created for a client belongs to the client")) {
+  failures.push("terms is missing the work-product sentence")
 }
 if (!terms.includes('href="/book"')) failures.push("terms is missing the book link")
 for (const [name, html] of [["privacy", privacy], ["terms", terms]]) {

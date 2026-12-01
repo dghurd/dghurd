@@ -29,10 +29,22 @@ export function Terms() {
             </p>
           </section>
           <section>
-            <h2 className="text-2xl font-semibold text-navy">Independence and confidentiality</h2>
-            <p className="mt-3">
-              Hurd &amp; Co. is Dillon Hurd&apos;s independent consulting practice. Its work is separate from his work for any employer, and all NDAs, confidentiality agreements, and intellectual property protections are always honored, for Dillon Hurd, his employers, and his clients.
-            </p>
+            <h2 className="text-2xl font-semibold text-navy">Independence and intellectual property</h2>
+            <div className="mt-3 space-y-4">
+              <p>
+                Hurd &amp; Co. is an independent consulting practice. It is not affiliated with, endorsed by, or acting on behalf of any of Dillon Hurd&apos;s current or past employers.
+              </p>
+              <p>
+                Work product created for a client belongs to the client that engaged Hurd &amp; Co., as set out in that client&apos;s written agreement.
+              </p>
+              <p>
+                No intellectual property or confidential information is shared between clients, employers, or partners. Each client&apos;s information is used only for that client&apos;s work.
+              </p>
+              <p>
+                All non-disclosure agreements, confidentiality obligations, and intellectual property protections are followed in full, with respect to Dillon Hurd, his employers, and his clients.
+              </p>
+              <p>If these terms and a signed agreement differ, the signed agreement controls.</p>
+            </div>
           </section>
           <section>
             <h2 className="text-2xl font-semibold text-navy">Site content</h2>
