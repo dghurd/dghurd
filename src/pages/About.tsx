@@ -50,7 +50,7 @@ export function About() {
           </picture>
           <div>
             <h1 className="text-4xl font-semibold tracking-tight text-navy sm:text-5xl">Dillon Hurd, Ph.D.</h1>
-            <p className="mt-3 text-lg leading-relaxed">Founder, Hurd &amp; Co.</p>
+            <p className="mt-3 text-lg leading-relaxed">Founder, serial entrepreneur, and technologist.</p>
           </div>
         </div>
 
