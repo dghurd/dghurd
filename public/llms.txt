@@ -1,0 +1,32 @@
+# Hurd & Co.
+
+> Hurd & Co. is Dillon Hurd's independent consulting practice for senior engineering, product, and strategy. One Ph.D. engineer. Not an agency.
+
+Base URL: https://dillonghurd.com/
+
+Hurd & Co. helps companies that build real things: hardware, software, and physics-informed AI. Dillon Hurd, Ph.D. (Dillon G. Hurd) is the founder. He holds a Ph.D. in Chemical & Biological Engineering from Iowa State University, developed the Wiener Physically-Informed Neural Network (W-PINN), and passed CMT Level I (Chartered Market Technician). He co-founded Haber Technologies, raised more than $7 million, grew revenue from $0 to $2 million, and led it as president through its 2024 acquisition.
+
+The practice spans manufacturing and industrial equipment, ag-tech and bio-process, hardware and IoT, fintech and quantitative research, health tech and med tech, and insurtech. Fintech work includes modeling and quantitative analysis for Greenwich Creek Capital Management in 2019 and again from 2026 as a contractor: systematic trading strategies, quantitative models, supporting software, and predictive models for investment research. W-PINN outperformed standard LSTM networks on dynamic time-series forecasting and control, and preliminary work applying it to financial-market data showed promising early results. Health-tech work includes US10918772B1, a solid-state heart (ventricular) assist device, NIH and NSF STTR Phase I grant proposals, and Ph.D. research applying W-PINN to Type 1 diabetes glucose forecasting for artificial pancreas systems. He is Head of Product at Nemus Insights, an agentic health insurance and benefits platform that grew from zero to more than 1,000 users in its first eight months.
+
+Booking a call is the only way to reach Hurd & Co. The site publishes no email address, phone number, or postal address. Intro calls are 30 minutes on Google Meet and are booked through Cal.com. Fees are quoted after the intro call and are not listed on the site.
+
+The practice is independent of Dillon Hurd's employers. A client's work, information, and intellectual property stay with that client and are not shared with other clients, employers, or partners.
+
+## Pages
+
+- [Home](https://dillonghurd.com/): Consulting overview, who it is for, services, ways to work together, and background.
+- [About Dillon Hurd](https://dillonghurd.com/about): Biography, credentials, research, patents, and profile links.
+- [Book a call](https://dillonghurd.com/book): Schedule a 30-minute intro call.
+- [Privacy](https://dillonghurd.com/privacy): Privacy policy. Last updated December 1, 2026.
+- [Terms](https://dillonghurd.com/terms): Site terms, including independence and intellectual property.
+- [Full summary](https://dillonghurd.com/llms-full.txt): Longer plain-language summary of the practice, services, and engagements.
+
+## Profiles
+
+- [LinkedIn](https://www.linkedin.com/in/dillon-g-hurd): Dillon G. Hurd.
+- [Google Scholar](https://scholar.google.com/citations?user=CdxiJikAAAAJ): Publications.
+- [ORCID](https://orcid.org/0000-0003-3648-3262): 0000-0003-3648-3262.
+- [GitHub](https://github.com/dghurd): dghurd.
+- [SciProfiles](https://sciprofiles.com/profile/5632745): Author profile.
+- [F6S](https://www.f6s.com/dillonhurd): Founder profile.
+- [Cal.com](https://cal.com/dillon-hurd/setup-meeting): Intro-call scheduler.

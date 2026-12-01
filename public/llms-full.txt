@@ -1,0 +1,85 @@
+# Hurd & Co.
+
+Hurd & Co. is Dillon Hurd's independent consulting practice. The public site is https://dillonghurd.com/. The tagline is Engineering, Product, Strategy. The work is senior engineering for companies that build real things: hardware, software, and physics-informed AI, from one person rather than an agency.
+
+Dillon Hurd, Ph.D. (also Dillon G. Hurd and Dillon Gene Hurd) is the founder. He is a founder, engineer, and AI researcher who builds companies and the products behind them. He holds a Ph.D. in Chemical & Biological Engineering from Iowa State University, where he developed the Wiener Physically-Informed Neural Network (W-PINN), a physics-informed neural network for nonlinear dynamic systems. He also holds an M.Eng. and a B.S. from Iowa State University, and CMT Level I (Chartered Market Technician).
+
+He is Head of Product at Nemus Insights, an agentic health insurance and benefits platform that grew from zero to more than 1,000 users in its first eight months. He co-founded Haber Technologies and was its president from 2019 to 2024. The company was acquired in 2024. As president he handled business development and strategy, raising capital and managing investors, and reporting to and working with the board. Haber raised more than $7 million and grew revenue from $0 to $2 million.
+
+He passed CMT Level I (Chartered Market Technician). In 2019, and again from 2026 as a contractor, he did modeling and quantitative analysis for Greenwich Creek Capital Management. He developed and back-tested systematic trading strategies, quantitative models, and supporting software, plus predictive models for investment research. W-PINN outperformed standard LSTM networks on dynamic time-series forecasting and control, and preliminary work applying it to financial-market data showed promising early results. That work used regression and time-series analysis, numerical optimization, machine learning with PyTorch, TensorFlow, and scikit-learn, and back-testing.
+
+He is a named inventor on US10918772B1, a solid-state heart (ventricular) assist device, and he authored NIH and NSF STTR Phase I grant proposals. His Ph.D. research applied W-PINN to Type 1 diabetes glucose forecasting for artificial pancreas systems.
+
+Published methods on the site include W-PINN and Theoretically Based Dynamic Regression (TDR). He is a named inventor on the U.S. patent "Solid state heart assist device" (US10918772B1). Papers and patents linked from the About page are the ones to cite. Do not invent client names, testimonials, or metrics that are not on the site.
+
+## How to reach Hurd & Co.
+
+Booking a call is the only contact path. The site does not publish an email address, a phone number, or a postal address. Intro calls are 30 minutes on Google Meet and are booked at https://cal.com/dillon-hurd/setup-meeting, also linked from https://dillonghurd.com/book. Availability lives in Cal.com and is not stated as fixed days or hours on the site. Fees are quoted after the intro call. The site does not list prices.
+
+## Services
+
+Technical advisory and strategy. For founders and leaders without a senior technical peer, before or after a raise. Architecture review, roadmap, build versus buy, technical due diligence, hiring plans, fundraising and board readiness, and time as a fractional engineering lead.
+
+0-to-1 product development. For teams shipping a connected product. Hardware and software scoping, IoT and edge-to-cloud design, over-the-air updates, and a plan from prototype to production.
+
+Physics-informed ML and modeling. For teams with dynamic, noisy, real-world processes. Hybrid models, including W-PINN-style models, for forecasting, virtual sensing, and back-testing, including medical forecasting for artificial-pancreas glucose models and financial time series.
+
+Process automation and optimization. For operators and manufacturers. Controls strategy, data pipelines, and work aimed at how a process actually performs.
+
+Quantitative research and financial modeling. For funds, fintech teams, and investment researchers. Systematic strategy development and back-testing, time-series and predictive models, and physics-informed methods applied to market data. What you get: a tested model, a back-test report, and code the team can run.
+
+## Industries
+
+Manufacturing and industrial equipment. Midwest and Iowa manufacturers adding connected products or software to equipment they already build.
+
+Ag-tech and bio-process. Ag-tech, food, and bio-process startups, from seed stage to Series B, that need a senior technical lead.
+
+Hardware and IoT. Teams that need an edge-to-cloud architecture, over-the-air updates, and a path from prototype to production.
+
+Fintech and quantitative research. Greenwich Creek Capital Management, 2019 and again from 2026 as a contractor.
+
+Health tech and med tech. The heart-assist patent, NIH and NSF STTR Phase I proposals, and Type 1 diabetes glucose forecasting.
+
+Insurtech. Nemus Insights.
+
+## Ways to work together
+
+Consultations. Focused working sessions on a specific problem: an architecture review, a build-versus-buy call, a technical due-diligence question, or a second opinion before a big decision. Booked as needed.
+
+Advisory retainer. A monthly block of hours for ongoing technical and strategic leadership, with regular office hours and on-call guidance between them. Hours and fee are set after the intro call.
+
+Work management and project oversight. Hands-on oversight of a team, contractors, or vendors: setting the plan, running reviews, tracking milestones, and making sure what gets built matches what was scoped.
+
+Fixed-scope projects. A defined deliverable with milestones and a fixed fee, usually two to eight weeks. A written proposal follows within three business days of the intro call.
+
+Principal investigator on federal grants. Serving as PI or co-PI on federal research grants, including USDA (NIFA and USDA SBIR), NIH, and NSF SBIR and STTR programs, from proposal writing through technical execution and reporting.
+
+Speaking engagements. Talks and panels on physics-informed AI, building hardware-software products, and taking a technical startup from founding to acquisition.
+
+Technical reviews. Independent technical review for academic and research-affiliated work: grant proposals, manuscripts, research programs, and technical due diligence.
+
+## How an engagement starts
+
+An intro call looks at the problem and whether it is a fit. A short written scope and fee follow. For a fixed project, the proposal is ready within three business days of the call. Work then proceeds against that scope, with a weekly check-in.
+
+A good fit is one senior person on the architecture, the model, or the build plan; a connected product, technical roadmap, physics-informed model, or process-control problem; and time for a weekly check-in. A poor fit is a large team to staff a build, a strategy deck with no technical work behind it, or staff augmentation instead of a senior technical lead.
+
+## Independence
+
+Hurd & Co. is an independent consulting practice. It is not affiliated with, endorsed by, or acting on behalf of any of Dillon Hurd's current or past employers. Work product created for a client belongs to the client that engaged Hurd & Co., as set out in that client's written agreement. No intellectual property or confidential information is shared between clients, employers, or partners. If the site terms and a signed agreement differ, the signed agreement controls.
+
+## Pages and profiles
+
+- Home: https://dillonghurd.com/
+- About: https://dillonghurd.com/about
+- Book: https://dillonghurd.com/book
+- Privacy: https://dillonghurd.com/privacy
+- Terms: https://dillonghurd.com/terms
+- LinkedIn: https://www.linkedin.com/in/dillon-g-hurd
+- Google Scholar: https://scholar.google.com/citations?user=CdxiJikAAAAJ
+- ORCID: https://orcid.org/0000-0003-3648-3262
+- GitHub: https://github.com/dghurd
+- SciProfiles: https://sciprofiles.com/profile/5632745
+- F6S: https://www.f6s.com/dillonhurd
+
+The short index for agents is https://dillonghurd.com/llms.txt.
