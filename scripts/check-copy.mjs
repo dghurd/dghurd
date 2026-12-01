@@ -1,0 +1,125 @@
+import fs from "node:fs"
+import path from "node:path"
+
+const root = process.cwd()
+
+function walk(dir, acc = []) {
+  if (!fs.existsSync(dir)) return acc
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    if (entry.name === "node_modules" || entry.name === ".git" || entry.name === "dist" || entry.name === ".ssr") {
+      continue
+    }
+    const full = path.join(dir, entry.name)
+    if (entry.isDirectory()) walk(full, acc)
+    else if (/\.(html|tsx?|jsx?|mjs|css|md|txt|xml|json)$/.test(entry.name)) acc.push(full)
+  }
+  return acc
+}
+
+const dollar = "$"
+const priceAndProduct = [
+  new RegExp("\\" + dollar + "50", "i"),
+  new RegExp("50 dollars", "i"),
+  new RegExp("fifty dollars", "i"),
+  new RegExp("\\" + dollar + "4,000", "i"),
+  new RegExp("\\" + dollar + "4000", "i"),
+  new RegExp("\\" + dollar + "100\\b", "i"),
+  new RegExp("100 per hour", "i"),
+  new RegExp("100/hour", "i"),
+  new RegExp("100/hr", "i"),
+  new RegExp(["dillon", "ai"].join("\\."), "i"),
+  new RegExp(["dillon", "ai"].join(""), "i"),
+  new RegExp(["ai", "dillonghurd"].join("\\."), "i"),
+  new RegExp(["personal", "finance"].join(" "), "i"),
+  new RegExp("phoresis", "i"),
+  new RegExp("phronesis", "i"),
+]
+
+const grainOnMarketing = [/grain/i, /dryer/i, /dri-?stack/i, /apex/i, /\bmoisture\b/i, /shivvers/i, /post-harvest/i]
+
+function scan(file, patterns) {
+  const text = fs.readFileSync(file, "utf8")
+  const hits = []
+  for (const pattern of patterns) {
+    if (pattern.test(text)) hits.push(pattern.toString())
+  }
+  return hits
+}
+
+const failures = []
+
+for (const file of walk(root)) {
+  if (file.endsWith(`${path.sep}scripts${path.sep}check-copy.mjs`)) continue
+  const hits = scan(file, priceAndProduct)
+  if (hits.length) failures.push(`${path.relative(root, file)}: ${hits.join(", ")}`)
+}
+
+const dist = path.join(root, "dist")
+for (const file of walk(dist)) {
+  const hits = scan(file, priceAndProduct)
+  if (hits.length) failures.push(`${path.relative(root, file)}: ${hits.join(", ")}`)
+}
+
+const marketingHtml = [
+  "index.html",
+  "book/index.html",
+  "thanks/index.html",
+  "privacy/index.html",
+  "terms/index.html",
+  "404.html",
+]
+
+for (const rel of marketingHtml) {
+  const file = path.join(dist, rel)
+  if (!fs.existsSync(file)) {
+    failures.push(`missing ${rel}`)
+    continue
+  }
+  const hits = scan(file, grainOnMarketing)
+  if (hits.length) failures.push(`${rel} grain terms: ${hits.join(", ")}`)
+  const html = fs.readFileSync(file, "utf8")
+  if (!html.includes("<h1")) failures.push(`${rel} missing h1`)
+  if (!html.includes("<title")) failures.push(`${rel} missing title`)
+  if (html.includes("<!--app-->") || html.includes("<!--head-->")) failures.push(`${rel} still has template markers`)
+}
+
+const home = fs.readFileSync(path.join(dist, "index.html"), "utf8")
+const about = fs.readFileSync(path.join(dist, "about/index.html"), "utf8")
+const book = fs.readFileSync(path.join(dist, "book/index.html"), "utf8")
+
+if (!home.includes("Senior engineering for companies that build real things.")) {
+  failures.push("home is not using headline A")
+}
+if (home.includes("From prototype to product, without hiring a department.")) {
+  failures.push("headline B is visible on home")
+}
+if (!home.includes("not active yet")) failures.push("home is missing the email placeholder")
+if (!home.includes("confirm before launch")) failures.push("home is missing the independence placeholder")
+if (!about.includes("Dillon Gene Hurd")) failures.push("about is missing the name variant")
+if (!about.includes("application/ld+json")) failures.push("about is missing JSON-LD")
+if (!about.includes("W-PINN")) failures.push("about is missing W-PINN")
+if (!book.includes("https://cal.com/dillon-hurd/setup-meeting")) failures.push("book is missing the Cal.com URL")
+if (!book.includes("not active yet")) failures.push("book is missing the email placeholder")
+if (!fs.readFileSync(path.join(dist, "privacy/index.html"), "utf8").includes("Draft placeholder")) {
+  failures.push("privacy is missing the draft placeholder")
+}
+if (!fs.readFileSync(path.join(dist, "terms/index.html"), "utf8").includes("Draft placeholder")) {
+  failures.push("terms is missing the draft placeholder")
+}
+if (!fs.readFileSync(path.join(dist, "thanks/index.html"), "utf8").includes("noindex")) {
+  failures.push("thanks should be noindex")
+}
+
+const analytics = /google-analytics|googletagmanager|cloudflareinsights|plausible|gtag\(/i
+for (const rel of ["index.html", "about/index.html", "book/index.html"]) {
+  if (analytics.test(fs.readFileSync(path.join(dist, rel), "utf8"))) {
+    failures.push(`${rel} includes an analytics script`)
+  }
+}
+
+if (failures.length) {
+  console.error(failures.join("\n"))
+  process.exit(1)
+}
+
+console.log("copy checks passed")

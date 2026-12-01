@@ -23,6 +23,29 @@ Co-Founder and President, Haber Technologies (2019–2024). Invented the DRI-Sta
 
 - LinkedIn: [linkedin.com/in/dillon-g-hurd](https://www.linkedin.com/in/dillon-g-hurd)
 
+## Website
+
+The consulting site is a static React app in this repo. Routes are prerendered into `dist` for Cloudflare Pages. The Pages project is the existing Direct Upload project `dillonghurd`. Merging a pull request does not deploy.
+
+```bash
+npm install
+npm run build
+npm run preview
+```
+
+`/book` links to the Cal.com event instead of embedding it. The event page currently shows a fee in its header, and an iframe would put that fee on this site. Set `EMBED_SCHEDULER` to `true` in `src/content/site.ts` only after that fee is no longer shown.
+
+Preview deployment (does not replace production):
+
+```bash
+npx wrangler pages deploy dist --project-name dillonghurd --branch <branch-name>
+```
+
+Production deployment, only after an explicit approval:
+
+```bash
+npx wrangler pages deploy dist --project-name dillonghurd
+```
 
 
 

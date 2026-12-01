@@ -1,0 +1,5 @@
+# The previous site was one page at /.
+# / is still the site root. It now serves the consulting home.
+# The biography, Person schema, and name-search metadata are at /about.
+# The Person @id stays https://dillonghurd.com/#dillon-hurd
+# /#hurd-and-co still resolves on the home page.

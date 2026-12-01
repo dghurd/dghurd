@@ -1,0 +1,51 @@
+import { profiles } from "@/content/site"
+
+export const personId = "https://dillonghurd.com/#dillon-hurd"
+
+export const neutralParagraphs = [
+  "Dillon Hurd, Ph.D. (Dillon G. Hurd) is an engineer who builds hardware, software, and the models that connect them. He holds a Ph.D. in Chemical & Biological Engineering from Iowa State University, where he developed the Wiener Physically-Informed Neural Network (W-PINN), a physics-informed neural network for nonlinear dynamic systems.",
+  "He is Head of Product at Nemus Insights, an agentic health insurance and benefits platform whose MVP reached more than 1,000 paying users in six months. He co-founded Haber Technologies and was its president from 2019 to 2024. The company was acquired in 2024.",
+]
+
+export const credentials = [
+  "Ph.D. in Chemical & Biological Engineering, Iowa State University",
+  "M.Eng. and B.S., Iowa State University",
+  "CMT Level I",
+]
+
+export const safePapers = [
+  {
+    title:
+      "Two-Stage Wiener-Physically-Informed-Neural-Network (W-PINN) AI Methodology for Highly Dynamic and Highly Complex Static Processes",
+    cite: "Stats, 2026",
+    href: "https://doi.org/10.3390/stats9010006",
+    datePublished: "2026-01-02",
+  },
+  {
+    title:
+      "Theoretically Based Dynamic Regression (TDR)—A New and Novel Regression Framework for Modeling Dynamic Behavior",
+    cite: "Stats, 2025",
+    href: "https://doi.org/10.3390/stats8040089",
+    datePublished: "2025-09-30",
+  },
+]
+
+export const heartPatent = {
+  title: "Solid state heart assist device",
+  cite: "US10918772B1",
+  href: "https://patents.google.com/patent/US10918772B1",
+  identifier: "US10918772B1",
+}
+
+export const wPinnPlain =
+  "W-PINN is the Wiener Physically-Informed Neural Network, a physics-informed neural network for nonlinear dynamic systems. The published method is a two-stage approach for processes that are highly dynamic, or highly complex and static."
+
+export const otherApplications =
+  "That line of work has been applied to Type 1 diabetes glucose forecasting and to distillation-column control."
+
+export const tdrPlain =
+  "Theoretically Based Dynamic Regression (TDR) is a regression framework for modeling dynamic behavior."
+
+export const neutralDescription = neutralParagraphs.join(" ")
+
+export const personSameAs = profiles.map((profile) => profile.href)

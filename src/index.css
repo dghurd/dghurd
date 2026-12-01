@@ -1,0 +1,159 @@
+/* Fallback faces match Inter and Plex metrics so the swap does not move the layout. */
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("@fontsource/inter/files/inter-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("@fontsource/inter/files/inter-latin-500-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("@fontsource/inter/files/inter-latin-600-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-400-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Inter Fallback";
+  src: local("Arial"), local("Liberation Sans"), local("Arimo");
+  ascent-override: 90.44%;
+  descent-override: 22.52%;
+  line-gap-override: 0%;
+  size-adjust: 107.12%;
+}
+
+@font-face {
+  font-family: "Plex Mono Fallback";
+  src: local("Courier New"), local("Liberation Mono");
+  ascent-override: 102.97%;
+  descent-override: 27.16%;
+  line-gap-override: 0%;
+  size-adjust: 95.6%;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+  Field & Steel. Gold is an accent, never body text on stone.
+  Logo navy (#012A5D) is not a page color; it stays inside the mark.
+*/
+:root {
+  --color-navy: #0b2545;
+  --color-steel: #8da9c4;
+  --color-gold: #c7933d;
+  --color-stone: #eef0eb;
+  --color-ink: #13151a;
+  --color-white: #ffffff;
+  --color-logo-navy: #012a5d;
+
+  --bg-page: var(--color-stone);
+  --bg-dark: var(--color-navy);
+  --bg-card: var(--color-white);
+  --text-body: var(--color-ink);
+  --text-heading: var(--color-navy);
+  --text-on-dark: var(--color-white);
+  --text-muted-on-dark: var(--color-steel);
+  --border-subtle: var(--color-steel);
+  --focus-ring: var(--color-navy);
+  --btn-primary-bg: var(--color-gold);
+  --btn-primary-text: var(--color-ink);
+  --btn-secondary-bg: transparent;
+  --btn-secondary-border: var(--color-navy);
+  --btn-secondary-text: var(--color-navy);
+
+  --background: 80 14% 93%;
+  --foreground: 228 14% 9%;
+  --primary: 38 52% 51%;
+  --primary-foreground: 228 14% 9%;
+  --border: 210 25% 66%;
+  --ring: 211 73% 16%;
+  --radius: 0.375rem;
+
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--color-stone);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--color-stone);
+  color: var(--color-ink);
+  font-family: Inter, "Inter Fallback", ui-sans-serif, system-ui, sans-serif;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-navy);
+  outline-offset: 3px;
+}
+
+.on-dark :focus-visible {
+  outline-color: var(--color-gold);
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: 0.75rem;
+  z-index: 60;
+  transform: translateY(-200%);
+  background: var(--color-gold);
+  color: var(--color-ink);
+  padding: 0.55rem 0.8rem;
+  font-weight: 600;
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+.blueprint {
+  background-color: var(--color-navy);
+  background-image:
+    linear-gradient(to right, rgba(141, 169, 196, 0.16) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(141, 169, 196, 0.16) 1px, transparent 1px);
+  background-size: 42px 42px;
+}
+
+::selection {
+  background: var(--color-gold);
+  color: var(--color-ink);
+}
+
+section[id] {
+  scroll-margin-top: 6rem;
+}
