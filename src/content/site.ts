@@ -81,7 +81,7 @@ export const engagements = [
   {
     name: "Principal investigator on federal grants",
     detail:
-      "Serving as PI or co-PI on federal research grants such as NIH and NSF SBIR and STTR programs, from proposal writing through technical execution and reporting.",
+      "Serving as PI or co-PI on federal research grants, including USDA (NIFA and USDA SBIR), NIH, and NSF SBIR and STTR programs, from proposal writing through technical execution and reporting.",
   },
   {
     name: "Speaking engagements",
