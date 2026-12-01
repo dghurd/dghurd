@@ -1,5 +1,4 @@
 import { Link } from "react-router-dom"
-import { ContactEmail } from "@/components/ContactEmail"
 import { ExternalLink } from "@/components/ExternalLink"
 import { Logo } from "@/components/Logo"
 import { profiles } from "@/content/site"
@@ -34,7 +33,6 @@ export function Footer() {
               Terms
             </Link>
           </nav>
-          <ContactEmail tone="dark" />
           <p className="max-w-md text-sm leading-relaxed text-steel" role="note">
             Placeholder — confirm before launch: Hurd &amp; Co. is Dillon Hurd&apos;s consulting
             practice and is independent of his employer.

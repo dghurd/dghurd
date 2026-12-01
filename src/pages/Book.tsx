@@ -1,4 +1,3 @@
-import { ContactEmail } from "@/components/ContactEmail"
 import { ExternalLink } from "@/components/ExternalLink"
 import { PageMeta } from "@/components/PageMeta"
 import { Button } from "@/components/ui/button"
@@ -56,11 +55,7 @@ export function Book() {
         <p className="mt-4">
           <ExternalLink href={BOOKING_URL}>Open the scheduler on Cal.com</ExternalLink>
         </p>
-        <h2 className="mt-12 text-2xl font-semibold text-navy">Email</h2>
-        <div className="mt-4">
-          <ContactEmail />
-        </div>
-        <p className="mt-3 leading-relaxed">Booking above is the way to reach Hurd &amp; Co.</p>
+        <p className="mt-8 leading-relaxed">Booking a call is the way to reach Hurd &amp; Co.</p>
         <p className="mt-6">
           <ExternalLink href={profiles[0].href} me>
             LinkedIn

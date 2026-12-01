@@ -1,14 +1,4 @@
-/**
- * CONTACT EMAIL — PLACEHOLDER
- * There is no live inbox yet. Cal.com is the only live contact path.
- * This is the only email address on the site. When the inbox exists,
- * set live to true. Do not add a second address.
- */
-export const contactEmail = {
-  address: "hello@dillonghurd.com",
-  live: false,
-  label: "Placeholder — this inbox is not active yet.",
-} as const
+/** Booking on Cal.com is the only contact path. Do not publish an email address. */
 
 /** Live Cal.com event. Change this if the event slug changes. */
 export const BOOKING_URL = "https://cal.com/dillon-hurd/setup-meeting"
