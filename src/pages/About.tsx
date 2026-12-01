@@ -109,6 +109,9 @@ export function About() {
             <li>
               <ExternalLink href={heartPatent.href}>{heartPatent.title}</ExternalLink>
               <span className="mt-1 block text-sm">{heartPatent.cite}</span>
+              <span className="mt-1 block text-sm">
+                A solid-state heart (ventricular) assist device. Dillon Hurd is a named inventor.
+              </span>
             </li>
           </ul>
         </section>

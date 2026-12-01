@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { headline } from "@/content/headlines"
 import { homeJsonLd } from "@/content/schema"
-import { audiences, engagements, goodFit, notAFit, proof, services, steps, whyHurd } from "@/content/site"
+import { engagements, goodFit, industries, notAFit, proof, services, steps, whyHurd } from "@/content/site"
 
 const homeMeta = {
   title: "Hurd & Co. | Engineering, Product, and Strategy Consulting",
@@ -64,25 +64,25 @@ export function Home() {
         </div>
       </section>
 
-      <section className="py-16 sm:py-24" aria-labelledby="who-heading">
+      <section id="industries" className="py-16 sm:py-24" aria-labelledby="who-heading">
         <div className="mx-auto w-full max-w-page px-5 sm:px-8">
-          <p className="font-mono text-xs uppercase tracking-[0.16em] text-navy">Who it is for</p>
+          <p className="font-mono text-xs uppercase tracking-[0.16em] text-navy">Industries</p>
           <h2 id="who-heading" className="mt-3 max-w-3xl text-3xl font-semibold tracking-tight text-navy sm:text-4xl">
             A senior technical peer, when you do not have one in the room.
           </h2>
           <p className="mt-4 max-w-2xl text-lg leading-relaxed">
-            Hurd &amp; Co. is a fit when the work needs one person who can hold the hardware, the software, and the model.
+            Hurd &amp; Co. is a fit when the work needs one person who can hold the hardware, the software, and the model. The same practice runs across these industries.
           </p>
-          <ul className="mt-10 grid gap-4 md:grid-cols-3">
-            {audiences.map((audience) => (
-              <li key={audience.name}>
+          <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {industries.map((industry) => (
+              <li key={industry.name}>
                 <Card className="h-full">
                   <div className="h-0.5 w-10 bg-gold" aria-hidden="true" />
                   <CardHeader>
-                    <CardTitle>{audience.name}</CardTitle>
+                    <CardTitle>{industry.name}</CardTitle>
                   </CardHeader>
                   <CardContent>
-                    <p className="leading-relaxed">{audience.detail}</p>
+                    <p className="leading-relaxed">{industry.detail}</p>
                   </CardContent>
                 </Card>
               </li>
@@ -102,14 +102,14 @@ export function Home() {
         <div className="mx-auto w-full max-w-page px-5 sm:px-8">
           <p className="font-mono text-xs uppercase tracking-[0.16em] text-navy">Services</p>
           <h2 id="services-heading" className="mt-3 max-w-3xl text-3xl font-semibold tracking-tight text-navy sm:text-4xl">
-            Four ways to use a senior engineer.
+            Ways to use a senior engineer.
           </h2>
           <p className="mt-4 max-w-2xl text-lg leading-relaxed">
             These are shapes of work, not a public rate card. The intro call is where we decide which one fits.
           </p>
-          <ul className="mt-10 grid gap-4 md:grid-cols-2 xl:grid-cols-4">
-            {services.map((service) => (
-              <li key={service.name}>
+          <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-6">
+            {services.map((service, index) => (
+              <li key={service.name} className={`lg:col-span-2 ${index === 3 ? "lg:col-start-2" : ""}`}>
                 <Card className="flex h-full flex-col">
                   <div className="h-0.5 w-10 bg-gold" aria-hidden="true" />
                   <CardHeader>

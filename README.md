@@ -17,7 +17,7 @@ Co-Founder and President, Haber Technologies (2019–2024). Invented the DRI-Sta
 
 - W-PINN and theoretically based dynamic regression (TDR) for nonlinear dynamic systems, with applications in Type 1 diabetes glucose forecasting, distillation-column control, and in-bin grain moisture sensing (peer-reviewed papers, 2025–2026).
 - Named inventor on U.S. patents for a solid-state heart assist device and for autonomous crop drying, conditioning, and storage management.
-- CMT Level I.
+- CMT Level I (Chartered Market Technician).
 
 ## Links
 

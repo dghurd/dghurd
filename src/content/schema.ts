@@ -93,6 +93,9 @@ const professionalService = {
     "process automation",
     "edge-to-cloud IoT",
     "technical due diligence",
+    "quantitative research",
+    "financial modeling",
+    "medical devices",
   ],
   hasOfferCatalog: offerCatalog,
 }
@@ -135,6 +138,11 @@ export function personJsonLd(description: string) {
       "@type": "CollegeOrUniversity",
       name: "Iowa State University",
     },
+    hasCredential: {
+      "@type": "EducationalOccupationalCredential",
+      name: "CMT Level I (Chartered Market Technician)",
+      credentialCategory: "certification",
+    },
     knowsAbout: [
       "physics-informed neural networks",
       "Wiener Physically-Informed Neural Network",
@@ -142,6 +150,8 @@ export function personJsonLd(description: string) {
       "hardware-software products",
       "edge-to-cloud IoT",
       "chemical and biological engineering",
+      "quantitative research",
+      "medical devices",
     ],
     subjectOf: [
       ...safePapers.map((paper) => ({

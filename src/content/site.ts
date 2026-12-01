@@ -42,7 +42,7 @@ export const services = [
   {
     name: "Physics-informed ML and modeling",
     for: "Teams with dynamic, noisy, real-world processes",
-    help: "Hybrid models, including W-PINN-style models, for forecasting, virtual sensing, and back-testing.",
+    help: "Hybrid models, including W-PINN-style models, for forecasting, virtual sensing, and back-testing. Applications include medical forecasting for artificial-pancreas glucose models and financial time series.",
     deliverables: "A working model, a validation report, and code someone else can run.",
   },
   {
@@ -50,6 +50,12 @@ export const services = [
     for: "Operators and manufacturers",
     help: "Controls strategy, data pipelines, and work aimed at how a process actually performs.",
     deliverables: "A control or optimization design, a pilot, and a results readout.",
+  },
+  {
+    name: "Quantitative research and financial modeling",
+    for: "Funds, fintech teams, and investment researchers",
+    help: "Systematic strategy development and back-testing, time-series and predictive models, and physics-informed methods applied to market data.",
+    deliverables: "A tested model, a back-test report, and code your team can run.",
   },
 ] as const
 
@@ -95,9 +101,9 @@ export const engagements = [
   },
 ] as const
 
-export const audiences = [
+export const industries = [
   {
-    name: "Manufacturers",
+    name: "Manufacturing and industrial equipment",
     detail:
       "Midwest and Iowa manufacturers adding connected products or software to equipment they already build.",
   },
@@ -110,6 +116,21 @@ export const audiences = [
     name: "Hardware and IoT",
     detail:
       "Hardware and IoT teams that need an edge-to-cloud architecture, over-the-air updates, and a path from prototype to production.",
+  },
+  {
+    name: "Fintech and quantitative research",
+    detail:
+      "Modeling and quantitative analysis for Greenwich Creek Capital Management in 2019, and again from 2026 as a contractor: systematic trading strategies, quantitative models, supporting software, and predictive models for investment research. Preliminary work applying W-PINN to financial-market data showed promising early results.",
+  },
+  {
+    name: "Health tech and med tech",
+    detail:
+      "Named inventor on US10918772B1, a solid-state heart (ventricular) assist device, and author of NIH and NSF STTR Phase I grant proposals. Ph.D. research applied W-PINN to Type 1 diabetes glucose forecasting for artificial pancreas systems.",
+  },
+  {
+    name: "Insurtech",
+    detail:
+      "Head of Product at Nemus Insights, an agentic health insurance and benefits platform that grew from zero to more than 1,000 users in its first eight months.",
   },
 ] as const
 
@@ -148,7 +169,7 @@ export const proof = [
   },
   {
     title: "U.S. patents",
-    detail: "Named inventor, including a solid-state heart assist device.",
+    detail: "Named inventor, including a solid-state heart (ventricular) assist device.",
   },
   {
     title: "Founded, funded, and sold",

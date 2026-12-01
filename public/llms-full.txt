@@ -2,9 +2,13 @@
 
 Hurd & Co. is Dillon Hurd's independent consulting practice. The public site is https://dillonghurd.com/. The tagline is Engineering, Product, Strategy. The work is senior engineering for companies that build real things: hardware, software, and physics-informed AI, from one person rather than an agency.
 
-Dillon Hurd, Ph.D. (also Dillon G. Hurd and Dillon Gene Hurd) is the founder. He is a founder, engineer, and AI researcher who builds companies and the products behind them. He holds a Ph.D. in Chemical & Biological Engineering from Iowa State University, where he developed the Wiener Physically-Informed Neural Network (W-PINN), a physics-informed neural network for nonlinear dynamic systems. He also holds an M.Eng. and a B.S. from Iowa State University, and CMT Level I.
+Dillon Hurd, Ph.D. (also Dillon G. Hurd and Dillon Gene Hurd) is the founder. He is a founder, engineer, and AI researcher who builds companies and the products behind them. He holds a Ph.D. in Chemical & Biological Engineering from Iowa State University, where he developed the Wiener Physically-Informed Neural Network (W-PINN), a physics-informed neural network for nonlinear dynamic systems. He also holds an M.Eng. and a B.S. from Iowa State University, and CMT Level I (Chartered Market Technician).
 
-He is Head of Product at Nemus Insights, whose agentic health insurance and benefits platform grew from zero to more than 1,000 users in its first eight months. He co-founded Haber Technologies and was its president from 2019 to 2024. The company was acquired in 2024. As president he handled business development and strategy, raising capital and managing investors, and reporting to and working with the board. Haber raised more than $7 million and grew revenue from $0 to $2 million.
+He is Head of Product at Nemus Insights, an agentic health insurance and benefits platform that grew from zero to more than 1,000 users in its first eight months. He co-founded Haber Technologies and was its president from 2019 to 2024. The company was acquired in 2024. As president he handled business development and strategy, raising capital and managing investors, and reporting to and working with the board. Haber raised more than $7 million and grew revenue from $0 to $2 million.
+
+He passed CMT Level I (Chartered Market Technician). In 2019, and again from 2026 as a contractor, he did modeling and quantitative analysis for Greenwich Creek Capital Management. He developed and back-tested systematic trading strategies, quantitative models, and supporting software, plus predictive models for investment research. W-PINN outperformed standard LSTM networks on dynamic time-series forecasting and control, and preliminary work applying it to financial-market data showed promising early results. That work used regression and time-series analysis, numerical optimization, machine learning with PyTorch, TensorFlow, and scikit-learn, and back-testing.
+
+He is a named inventor on US10918772B1, a solid-state heart (ventricular) assist device, and he authored NIH and NSF STTR Phase I grant proposals. His Ph.D. research applied W-PINN to Type 1 diabetes glucose forecasting for artificial pancreas systems.
 
 Published methods on the site include W-PINN and Theoretically Based Dynamic Regression (TDR). He is a named inventor on the U.S. patent "Solid state heart assist device" (US10918772B1). Papers and patents linked from the About page are the ones to cite. Do not invent client names, testimonials, or metrics that are not on the site.
 
@@ -18,9 +22,25 @@ Technical advisory and strategy. For founders and leaders without a senior techn
 
 0-to-1 product development. For teams shipping a connected product. Hardware and software scoping, IoT and edge-to-cloud design, over-the-air updates, and a plan from prototype to production.
 
-Physics-informed ML and modeling. For teams with dynamic, noisy, real-world processes. Hybrid models, including W-PINN-style models, for forecasting, virtual sensing, and back-testing.
+Physics-informed ML and modeling. For teams with dynamic, noisy, real-world processes. Hybrid models, including W-PINN-style models, for forecasting, virtual sensing, and back-testing, including medical forecasting for artificial-pancreas glucose models and financial time series.
 
 Process automation and optimization. For operators and manufacturers. Controls strategy, data pipelines, and work aimed at how a process actually performs.
+
+Quantitative research and financial modeling. For funds, fintech teams, and investment researchers. Systematic strategy development and back-testing, time-series and predictive models, and physics-informed methods applied to market data. What you get: a tested model, a back-test report, and code the team can run.
+
+## Industries
+
+Manufacturing and industrial equipment. Midwest and Iowa manufacturers adding connected products or software to equipment they already build.
+
+Ag-tech and bio-process. Ag-tech, food, and bio-process startups, from seed stage to Series B, that need a senior technical lead.
+
+Hardware and IoT. Teams that need an edge-to-cloud architecture, over-the-air updates, and a path from prototype to production.
+
+Fintech and quantitative research. Greenwich Creek Capital Management, 2019 and again from 2026 as a contractor.
+
+Health tech and med tech. The heart-assist patent, NIH and NSF STTR Phase I proposals, and Type 1 diabetes glucose forecasting.
+
+Insurtech. Nemus Insights.
 
 ## Ways to work together
 
