@@ -24,7 +24,7 @@ export function Thanks() {
         <p className="font-mono text-xs uppercase tracking-[0.16em] text-navy">Booked</p>
         <h1 className="mt-3 text-4xl font-semibold tracking-tight text-navy sm:text-5xl">You are on the calendar</h1>
         <p className="mt-5 text-lg leading-relaxed">
-          The intro call is {meeting.length} on {meeting.where}. The invite has the meeting link. {meeting.when}.
+          The intro call is {meeting.length} on {meeting.where}. The invite has the meeting link.
         </p>
         <h2 className="mt-10 text-2xl font-semibold text-navy">What to prepare</h2>
         <ul className="mt-4 list-disc space-y-2 pl-5 leading-relaxed">

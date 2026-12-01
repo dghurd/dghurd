@@ -7,14 +7,13 @@ import { BOOKING_EMBED_URL, BOOKING_URL, EMBED_SCHEDULER, meeting, profiles } fr
 const bookMeta = {
   title: "Book a call | Hurd & Co.",
   description:
-    "Schedule a 30-minute intro call with Hurd & Co. Google Meet, Fridays 12 to 4 PM Central Time.",
+    "Schedule a 30-minute intro call with Hurd & Co. Intro calls are booked through Cal.com.",
   path: "/book",
   keywords: "Hurd & Co., book a call, intro call, engineering consulting",
 }
 
 const expectations = [
   `${meeting.length} on ${meeting.where}. The calendar invite carries the link.`,
-  meeting.when,
   "Bring the problem in a sentence or two, plus the timeline you have in mind.",
   "If we both want to continue, you get a written scope and fee afterward.",
 ]
@@ -29,7 +28,7 @@ export function Book() {
           Schedule a 30-minute intro call
         </h1>
         <p className="mt-5 text-lg leading-relaxed">
-          One conversation to see whether Hurd &amp; Co. is the right fit. {meeting.length} on {meeting.where}. {meeting.when}.
+          One conversation to see whether Hurd &amp; Co. is the right fit. {meeting.length} on {meeting.where}. Intro calls are booked through Cal.com.
         </p>
         <h2 className="mt-10 text-2xl font-semibold text-navy">What to expect</h2>
         <ul className="mt-4 list-disc space-y-2 pl-5 leading-relaxed">

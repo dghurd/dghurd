@@ -246,7 +246,7 @@ export function Home() {
             Have a hard technical problem?
           </h2>
           <p className="mt-4 max-w-xl text-lg leading-relaxed text-white">
-            Start with a 30-minute intro call on Google Meet. Fridays, 12 to 4 PM Central.
+            Start with a 30-minute intro call. Intro calls are booked through Cal.com.
           </p>
           <div className="mt-8">
             <Button asChild>

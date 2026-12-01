@@ -21,10 +21,10 @@ export const BOOKING_EMBED_URL = `${BOOKING_URL}?embed=true`
  */
 export const EMBED_SCHEDULER = false
 
+/** Availability lives in Cal.com. Do not put days or hours on the site. */
 export const meeting = {
   length: "30 minutes",
   where: "Google Meet",
-  when: "Fridays, 12 to 4 PM Central Time (CT)",
 } as const
 
 export const profiles = [
@@ -71,7 +71,7 @@ export const engagements = [
   {
     name: "Intro call",
     detail:
-      "Thirty minutes on Google Meet, Fridays 12 to 4 PM Central. We use it to understand the problem and whether it is a fit.",
+      "Intro calls are booked through Cal.com.",
   },
   {
     name: "Advisory retainer",
@@ -155,7 +155,7 @@ export const steps = [
   {
     title: "Intro call",
     detail:
-      "Thirty minutes on Google Meet. Fridays, 12 to 4 PM Central. We look at the problem and whether it is a fit.",
+      "Booked through Cal.com. We look at the problem and whether it is a fit.",
   },
   {
     title: "Scoped proposal",
