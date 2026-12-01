@@ -50,7 +50,10 @@ export function About() {
           </picture>
           <div>
             <h1 className="text-4xl font-semibold tracking-tight text-navy sm:text-5xl">Dillon Hurd, Ph.D.</h1>
-            <p className="mt-3 text-lg leading-relaxed">Founder, serial entrepreneur, and technologist.</p>
+            <p className="mt-3 text-lg leading-snug sm:max-w-md">
+              <span className="block sm:inline">Founder, engineer, and AI researcher</span>{" "}
+              <span className="block sm:inline">who builds companies and the products behind them</span>
+            </p>
           </div>
         </div>
 
