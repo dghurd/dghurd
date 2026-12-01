@@ -79,6 +79,7 @@ h1 {
   color: var(--muted);
 }
 
+.papers,
 .profiles {
   margin-top: 2.5rem;
   padding-top: 1.25rem;
@@ -93,6 +94,7 @@ h2 {
   text-transform: uppercase;
 }
 
+.papers ul,
 .profiles ul {
   margin: 0.85rem 0 0;
   padding: 0;
@@ -101,6 +103,17 @@ h2 {
 
 .profiles li {
   margin: 0.3rem 0;
+}
+
+.papers li {
+  margin: 0.95rem 0 0;
+}
+
+.cite {
+  display: block;
+  margin-top: 0.15rem;
+  color: var(--muted);
+  font-size: 0.95rem;
 }
 
 a {
