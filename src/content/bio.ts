@@ -3,12 +3,12 @@ import { profiles } from "@/content/site"
 export const personId = "https://dillonghurd.com/#dillon-hurd"
 
 export const neutralParagraphs = [
+  "He co-founded Haber Technologies and was its president from 2019 to 2024. The company was acquired in 2024.",
+  "As president of Haber, he handled the business as well as the engineering: business development and strategy, raising capital and managing investors, and reporting to and working with the board.",
   "Dillon Hurd, Ph.D. (Dillon G. Hurd) is an engineer who builds hardware, software, and the models that connect them. He holds a Ph.D. in Chemical & Biological Engineering from Iowa State University, where he developed the Wiener Physically-Informed Neural Network (W-PINN), a physics-informed neural network for nonlinear dynamic systems.",
   "He is a named inventor on US10918772B1, a solid-state heart (ventricular) assist device, and he authored NIH and NSF STTR Phase I grant proposals. His Ph.D. research applied W-PINN to Type 1 diabetes glucose forecasting for artificial pancreas systems.",
   "In 2019, and again from 2026 as a contractor, he did modeling and quantitative analysis for Greenwich Creek Capital Management. He developed and back-tested systematic trading strategies, quantitative models, and supporting software, plus predictive models for investment research. W-PINN outperformed standard LSTM networks on dynamic time-series forecasting and control, and preliminary work applying it to financial-market data showed promising early results. That work used regression and time-series analysis, numerical optimization, machine learning with PyTorch, TensorFlow, and scikit-learn, and back-testing.",
   "He is Head of Product at Nemus Insights, whose agentic health insurance and benefits platform grew from zero to more than 1,000 users in its first eight months.",
-  "He co-founded Haber Technologies and was its president from 2019 to 2024. The company was acquired in 2024.",
-  "As president of Haber, he handled the business as well as the engineering: business development and strategy, raising capital and managing investors, and reporting to and working with the board.",
 ]
 
 export const credentials = [
