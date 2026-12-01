@@ -4,7 +4,9 @@ export const personId = "https://dillonghurd.com/#dillon-hurd"
 
 export const neutralParagraphs = [
   "Dillon Hurd, Ph.D. (Dillon G. Hurd) is an engineer who builds hardware, software, and the models that connect them. He holds a Ph.D. in Chemical & Biological Engineering from Iowa State University, where he developed the Wiener Physically-Informed Neural Network (W-PINN), a physics-informed neural network for nonlinear dynamic systems.",
-  "He is Head of Product at Nemus Insights, an agentic health insurance and benefits platform whose MVP reached more than 1,000 paying users in six months. He co-founded Haber Technologies and was its president from 2019 to 2024. The company was acquired in 2024.",
+  "He is Head of Product at Nemus Insights, whose agentic health insurance and benefits platform grew from zero to more than 1,000 users in its first eight months.",
+  "He co-founded Haber Technologies and was its president from 2019 to 2024. The company was acquired in 2024.",
+  "As president of Haber, he handled the business as well as the engineering: business development and strategy, raising capital and managing investors, and reporting to and working with the board.",
 ]
 
 export const credentials = [

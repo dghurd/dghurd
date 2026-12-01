@@ -39,8 +39,8 @@ export const profiles = [
 export const services = [
   {
     name: "Technical advisory and strategy",
-    for: "Founders and leaders without a senior technical peer",
-    help: "Architecture review, roadmap, build versus buy, technical due diligence, hiring plans, and time as a fractional engineering lead.",
+    for: "Founders and leaders without a senior technical peer, before or after a raise",
+    help: "Architecture review, roadmap, build versus buy, technical due diligence, hiring plans, fundraising and board readiness (the technical story behind a raise, investor and board updates), and time as a fractional engineering lead.",
     deliverables: "A written review, a roadmap, a decision memo, and regular office hours.",
   },
   {
@@ -103,6 +103,30 @@ export const audiences = [
   },
 ] as const
 
+export const whyHurd = {
+  heading: "Founder experience and engineering depth, in one person.",
+  intro:
+    "Most technical advisors have built either the product or the company. Dillon has built both. He co-founded Haber Technologies, raised more than $7 million, grew revenue from $0 to $2 million, and led it as president through its acquisition in 2024. Since then he has helped the Nemus Insights team go from zero to more than 1,000 users in its first eight months.",
+  points: [
+    {
+      title: "Engineering and research",
+      detail:
+        "Ph.D. engineer, published researcher, and named inventor on U.S. patents. Physics-informed AI and machine learning, including the W-PINN method he created.",
+    },
+    {
+      title: "Physical products, end to end",
+      detail:
+        "Software, electrical, mechanical, and manufacturing, from the first prototype through production at scale and the field teams that support it.",
+    },
+    {
+      title: "The business side",
+      detail:
+        "Business development, business strategy, fundraising and investor management, and board management, learned as a founder and president rather than from the sidelines.",
+    },
+  ],
+  close: "That mix means the technical plan and the business plan get made together.",
+} as const
+
 export const proof = [
   {
     title: "Ph.D., Iowa State",
@@ -117,8 +141,13 @@ export const proof = [
     detail: "Named inventor, including a solid-state heart assist device.",
   },
   {
-    title: "Built and sold",
-    detail: "Co-founded a hardware-software company that was acquired in 2024.",
+    title: "Founded, funded, and sold",
+    detail:
+      "Co-founded Haber Technologies, raised more than $7M, grew revenue from $0 to $2M, and led it to a 2024 acquisition.",
+  },
+  {
+    title: "Zero to 1,000+ users",
+    detail: "Helped Nemus Insights reach more than 1,000 users in its first eight months.",
   },
 ] as const
 

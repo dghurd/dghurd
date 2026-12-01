@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { headline } from "@/content/headlines"
 import { homeJsonLd } from "@/content/schema"
-import { audiences, engagements, goodFit, notAFit, proof, services, steps } from "@/content/site"
+import { audiences, engagements, goodFit, notAFit, proof, services, steps, whyHurd } from "@/content/site"
 
 const homeMeta = {
   title: "Hurd & Co. | Engineering, Product, Strategy",
@@ -36,6 +36,31 @@ export function Home() {
               See services
             </a>
           </div>
+        </div>
+      </section>
+
+      <section id="why-hurd" className="bg-white py-16 sm:py-24" aria-labelledby="why-heading">
+        <div className="mx-auto w-full max-w-page px-5 sm:px-8">
+          <h2 id="why-heading" className="max-w-3xl text-3xl font-semibold tracking-tight text-navy sm:text-4xl">
+            {whyHurd.heading}
+          </h2>
+          <p className="mt-4 max-w-3xl text-lg leading-relaxed">{whyHurd.intro}</p>
+          <ul className="mt-10 grid gap-4 md:grid-cols-3">
+            {whyHurd.points.map((point) => (
+              <li key={point.title}>
+                <Card className="h-full">
+                  <div className="h-0.5 w-10 bg-gold" aria-hidden="true" />
+                  <CardHeader>
+                    <CardTitle>{point.title}</CardTitle>
+                  </CardHeader>
+                  <CardContent>
+                    <p className="leading-relaxed">{point.detail}</p>
+                  </CardContent>
+                </Card>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-8 max-w-3xl text-lg leading-relaxed">{whyHurd.close}</p>
         </div>
       </section>
 
@@ -167,11 +192,14 @@ export function Home() {
         <div className="mx-auto w-full max-w-page px-5 sm:px-8">
           <p className="font-mono text-xs uppercase tracking-[0.16em] text-navy">Background</p>
           <h2 id="proof-heading" className="mt-3 max-w-3xl text-3xl font-semibold tracking-tight text-navy sm:text-4xl">
-            Four facts. No borrowed logos.
+            The record, without borrowed logos.
           </h2>
-          <ul className="mt-10 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
-            {proof.map((item) => (
-              <li key={item.title} className="border border-steel p-5">
+          <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-6">
+            {proof.map((item, index) => (
+              <li
+                key={item.title}
+                className={`border border-steel p-5 lg:col-span-2 ${index === 3 ? "lg:col-start-2" : ""}`}
+              >
                 <h3 className="text-lg font-semibold text-navy">{item.title}</h3>
                 <p className="mt-2 leading-relaxed">{item.detail}</p>
               </li>
@@ -195,7 +223,11 @@ export function Home() {
               The person behind the practice
             </h2>
             <div className="mt-4 max-w-2xl space-y-3 text-lg leading-relaxed">
-              <p>Dillon Hurd is a Ph.D. engineer who has taken a hardware-software company from founding through an acquisition.</p>
+              <p>
+                Dillon Hurd is a founder and Ph.D. engineer. He co-founded Haber Technologies and led it as president
+                through fundraising, board governance, and growth to its 2024 acquisition, and he now helps early teams
+                like Nemus Insights go from zero to real traction.
+              </p>
               <p>His published work includes the Wiener Physically-Informed Neural Network, a method for nonlinear dynamic systems.</p>
               <p>The biography, credentials, papers, and patents live on their own page.</p>
             </div>

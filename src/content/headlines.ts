@@ -11,7 +11,7 @@ export const HEADLINES = {
     eyebrow: "Engineering · Product · Strategy",
     title: "Senior engineering for companies that build real things.",
     subhead:
-      "Hardware, software, and physics-informed AI from one Ph.D. engineer who has built and sold a company.",
+      "A founder who built and sold a company, and a Ph.D. engineer who still builds: hardware, software, and physics-informed AI from one person.",
   },
   B: {
     id: "B",
