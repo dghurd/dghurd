@@ -70,6 +70,16 @@ h1 {
   line-height: 1.45;
 }
 
+.header-link {
+  margin: 1.15rem 0 0;
+  font-size: 0.95rem;
+}
+
+.header-link a {
+  display: inline-block;
+  padding: 0.15rem 0;
+}
+
 .intro {
   margin: 2rem 0 0;
 }
@@ -137,6 +147,106 @@ a:focus-visible {
   margin: 1.25rem 0 0;
 }
 
+.consulting {
+  margin-top: 2.5rem;
+  padding: 1.35rem 1.25rem 1.45rem;
+  border: 1px solid var(--line);
+  scroll-margin-top: 1.25rem;
+}
+
+.consulting-intro {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.25rem;
+}
+
+.headshot {
+  width: 11.25rem;
+  max-width: 46%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 1rem;
+  flex: none;
+}
+
+.consulting-copy {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.consulting-header {
+  margin: 0;
+  line-height: 0;
+}
+
+.logo-full {
+  display: block;
+  width: 15rem;
+  max-width: 100%;
+  height: auto;
+}
+
+.consulting p {
+  margin: 0.85rem 0 0;
+}
+
+@media (max-width: 36rem) {
+  .consulting-intro {
+    flex-direction: column;
+  }
+
+  .headshot {
+    width: 10rem;
+    max-width: 100%;
+  }
+}
+
+.consult-note {
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+.consult-link {
+  position: relative;
+  display: inline-block;
+  max-width: 100%;
+  margin-top: 1.05rem;
+  padding: 0.8rem 1.15rem;
+  border: 1px solid #012A5D;
+  background: #012A5D;
+  color: #C7933D;
+  font-size: 1.05rem;
+  line-height: 1.3;
+  text-decoration: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  .consult-link {
+    border-color: #C7933D;
+  }
+
+  .logo-full {
+    background: #f6f4f0;
+  }
+}
+
+.consult-link:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+}
+
+.consult-link:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+
+@media (max-width: 24rem) {
+  .consulting {
+    padding: 1.15rem 1rem 1.25rem;
+  }
+}
+
 .booking {
   margin-top: 1.75rem;
   padding: 1.15rem 1.2rem 1.3rem;
@@ -194,5 +304,19 @@ a:focus-visible {
   a[href^="http"]::after {
     content: " (" attr(href) ")";
     font-size: 0.85em;
+  }
+
+  .consult-link {
+    background: transparent;
+    color: #000;
+    border-color: #000;
+  }
+}
+
+@media (forced-colors: active) {
+  .consult-link {
+    border: 1px solid ButtonText;
+    background: ButtonFace;
+    color: ButtonText;
   }
 }
