@@ -1,5 +1,5 @@
+import { Link } from "react-router-dom"
 import { PageMeta } from "@/components/PageMeta"
-import { PlaceholderNote } from "@/components/PlaceholderNote"
 
 const termsMeta = {
   title: "Terms | Hurd & Co.",
@@ -14,15 +14,66 @@ export function Terms() {
       <PageMeta {...termsMeta} />
       <article className="mx-auto w-full max-w-3xl px-5 py-14 sm:px-8 sm:py-20">
         <h1 className="text-4xl font-semibold tracking-tight text-navy">Terms</h1>
-        <div className="mt-6">
-          <PlaceholderNote>Have this page reviewed before publishing.</PlaceholderNote>
-        </div>
-        <div className="mt-8 space-y-4 text-base leading-relaxed sm:text-lg">
-          <p>The pages on this site describe Hurd &amp; Co. They are not an offer that forms a contract by themselves.</p>
-          <p>
-            An intro call does not start a project. Advisory and project work starts only under a separate written agreement. The scheduler shows the time and the terms presented at booking.
-          </p>
-          <p>Fees for later work are in that written agreement, not on this page.</p>
+        <p className="mt-3 text-sm leading-relaxed">Last updated: December 1, 2026</p>
+        <div className="mt-10 space-y-10 text-base leading-relaxed sm:text-lg">
+          <section>
+            <h2 className="text-2xl font-semibold text-navy">Using this site</h2>
+            <p className="mt-3">
+              These pages describe Hurd &amp; Co. Reading them, or using the site, does not by itself create a client relationship or a contract.
+            </p>
+          </section>
+          <section>
+            <h2 className="text-2xl font-semibold text-navy">Intro calls and later work</h2>
+            <p className="mt-3">
+              An intro call does not start a project. Advisory and project work starts only under a separate written agreement. The scheduler shows the time and the terms presented at booking. Fees for later work are in that written agreement, not on this page.
+            </p>
+          </section>
+          <section>
+            <h2 className="text-2xl font-semibold text-navy">Independence and confidentiality</h2>
+            <p className="mt-3">
+              Hurd &amp; Co. is Dillon Hurd&apos;s independent consulting practice. Its work is separate from his work for any employer, and all NDAs, confidentiality agreements, and intellectual property protections are always honored, for Dillon Hurd, his employers, and his clients.
+            </p>
+          </section>
+          <section>
+            <h2 className="text-2xl font-semibold text-navy">Site content</h2>
+            <p className="mt-3">
+              The text, logo, and other materials on this site belong to Hurd &amp; Co. or are used with permission. You may read them and link to them. Copying them for your own commercial use needs permission.
+            </p>
+          </section>
+          <section>
+            <h2 className="text-2xl font-semibold text-navy">Other sites</h2>
+            <p className="mt-3">
+              Links to Cal.com, LinkedIn, and other sites leave dillonghurd.com. Those sites set their own terms. Booking and payment for an intro call are handled there, not on this site.
+            </p>
+          </section>
+          <section>
+            <h2 className="text-2xl font-semibold text-navy">No warranty</h2>
+            <p className="mt-3">
+              The site is a general description of the practice. It is not legal, financial, or other professional advice, and it is not a substitute for a written agreement.
+            </p>
+          </section>
+          <section>
+            <h2 className="text-2xl font-semibold text-navy">Liability</h2>
+            <p className="mt-3">
+              To the extent the law allows, Hurd &amp; Co. is not liable for damages that come from using this site or from relying on it in place of a written agreement. This limit does not change a written agreement for later work.
+            </p>
+          </section>
+          <section>
+            <h2 className="text-2xl font-semibold text-navy">Changes to these terms</h2>
+            <p className="mt-3">
+              Hurd &amp; Co. may update these terms. When it does, the date at the top of this page will change. The version posted here is the one that applies to use of the site.
+            </p>
+          </section>
+          <section>
+            <h2 className="text-2xl font-semibold text-navy">Contact</h2>
+            <p className="mt-3">
+              Questions about these terms can be raised by booking a call through the{" "}
+              <Link className="font-semibold text-navy underline underline-offset-4" to="/book">
+                Book page
+              </Link>
+              .
+            </p>
+          </section>
         </div>
       </article>
     </>

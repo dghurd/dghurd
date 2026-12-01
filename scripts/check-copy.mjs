@@ -106,11 +106,21 @@ if (!about.includes("Dillon Gene Hurd")) failures.push("about is missing the nam
 if (!about.includes("application/ld+json")) failures.push("about is missing JSON-LD")
 if (!about.includes("W-PINN")) failures.push("about is missing W-PINN")
 if (!book.includes("https://cal.com/dillon-hurd/setup-meeting")) failures.push("book is missing the Cal.com URL")
-if (!fs.readFileSync(path.join(dist, "privacy/index.html"), "utf8").includes("Draft placeholder")) {
-  failures.push("privacy is missing the draft placeholder")
+const privacy = fs.readFileSync(path.join(dist, "privacy/index.html"), "utf8")
+const terms = fs.readFileSync(path.join(dist, "terms/index.html"), "utf8")
+if (!privacy.includes("Last updated: December 1, 2026")) failures.push("privacy is missing the updated date")
+if (!privacy.includes("Cloudflare")) failures.push("privacy is missing the hosting note")
+if (!privacy.includes("https://cal.com/privacy")) failures.push("privacy is missing the Cal.com policy link")
+if (!privacy.includes('href="/book"')) failures.push("privacy is missing the book link")
+if (!terms.includes("independent consulting practice")) failures.push("terms is missing the independence statement")
+if (!terms.includes("confidentiality agreements, and intellectual property protections are always honored")) {
+  failures.push("terms is missing the confidentiality sentence")
 }
-if (!fs.readFileSync(path.join(dist, "terms/index.html"), "utf8").includes("Draft placeholder")) {
-  failures.push("terms is missing the draft placeholder")
+if (!terms.includes('href="/book"')) failures.push("terms is missing the book link")
+for (const [name, html] of [["privacy", privacy], ["terms", terms]]) {
+  if (html.includes("Draft placeholder") || html.includes("Placeholder")) {
+    failures.push(`${name} still has a placeholder banner`)
+  }
 }
 if (!fs.readFileSync(path.join(dist, "thanks/index.html"), "utf8").includes("noindex")) {
   failures.push("thanks should be noindex")
