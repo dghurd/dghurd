@@ -78,6 +78,21 @@ export const engagements = [
     detail:
       "A defined deliverable with milestones and a fixed fee, usually two to eight weeks. You get a written proposal within three business days of the intro call.",
   },
+  {
+    name: "Principal investigator on federal grants",
+    detail:
+      "Serving as PI or co-PI on federal research grants such as NIH and NSF SBIR and STTR programs, from proposal writing through technical execution and reporting.",
+  },
+  {
+    name: "Speaking engagements",
+    detail:
+      "Talks and panels on physics-informed AI, building hardware-software products, and taking a technical startup from founding to acquisition.",
+  },
+  {
+    name: "Technical reviews",
+    detail:
+      "Independent technical review for academic and research-affiliated work: grant proposals, manuscripts, research programs, and technical due diligence.",
+  },
 ] as const
 
 export const audiences = [

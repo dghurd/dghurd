@@ -153,9 +153,12 @@ export function Home() {
           </ol>
 
           <h3 className="mt-14 text-2xl font-semibold text-navy">Ways to work together</h3>
-          <ul className="mt-6 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+          <ul className="mt-6 flex flex-wrap justify-center gap-4">
             {engagements.map((engagement) => (
-              <li key={engagement.name} className="border border-steel bg-white p-5">
+              <li
+                key={engagement.name}
+                className="w-full border border-steel bg-white p-5 md:w-[calc(50%-0.5rem)] lg:w-[calc(25%-0.75rem)]"
+              >
                 <h4 className="text-lg font-semibold text-navy">{engagement.name}</h4>
                 <p className="mt-2 leading-relaxed">{engagement.detail}</p>
               </li>
