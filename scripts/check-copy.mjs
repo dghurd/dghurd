@@ -93,7 +93,15 @@ if (!home.includes("Senior engineering for companies that build real things.")) 
 if (home.includes("From prototype to product, without hiring a department.")) {
   failures.push("headline B is visible on home")
 }
-if (!home.includes("confirm before launch")) failures.push("home is missing the independence placeholder")
+if (!home.includes("independent consulting practice")) {
+  failures.push("home is missing the independence statement")
+}
+if (!home.includes("confidentiality agreements, and intellectual property protections are always honored")) {
+  failures.push("home is missing the confidentiality sentence")
+}
+if (home.includes("confirm before launch") || home.includes("not active yet")) {
+  failures.push("home still has a launch placeholder")
+}
 if (!about.includes("Dillon Gene Hurd")) failures.push("about is missing the name variant")
 if (!about.includes("application/ld+json")) failures.push("about is missing JSON-LD")
 if (!about.includes("W-PINN")) failures.push("about is missing W-PINN")
@@ -109,9 +117,15 @@ if (!fs.readFileSync(path.join(dist, "thanks/index.html"), "utf8").includes("noi
 }
 
 const publishedInbox = /mailto:|[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/
-for (const rel of ["index.html", "about/index.html", "book/index.html", "thanks/index.html", "privacy/index.html", "terms/index.html", "404.html"]) {
-  const html = fs.readFileSync(path.join(dist, rel), "utf8")
-  if (publishedInbox.test(html)) failures.push(`${rel} publishes an email address`)
+const inboxCopy = ["not active yet", "this inbox", "confirm before launch"]
+for (const file of walk(dist)) {
+  if (!/\.(html|js)$/.test(file)) continue
+  const text = fs.readFileSync(file, "utf8")
+  const rel = path.relative(dist, file)
+  if (publishedInbox.test(text)) failures.push(`${rel} publishes an email address`)
+  for (const phrase of inboxCopy) {
+    if (text.includes(phrase)) failures.push(`${rel} still says “${phrase}”`)
+  }
 }
 
 const analytics = /google-analytics|googletagmanager|cloudflareinsights|plausible|gtag\(/i

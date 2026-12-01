@@ -33,9 +33,11 @@ export function Footer() {
               Terms
             </Link>
           </nav>
-          <p className="max-w-md text-sm leading-relaxed text-steel" role="note">
-            Placeholder — confirm before launch: Hurd &amp; Co. is Dillon Hurd&apos;s consulting
-            practice and is independent of his employer.
+          <p className="max-w-xl text-sm leading-relaxed text-steel">
+            Hurd &amp; Co. is Dillon Hurd&apos;s independent consulting practice. Its work is
+            separate from his work for any employer, and all NDAs, confidentiality agreements, and
+            intellectual property protections are always honored, for Dillon Hurd, his employers,
+            and his clients.
           </p>
         </div>
       </div>
