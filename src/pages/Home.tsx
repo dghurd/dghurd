@@ -153,7 +153,7 @@ export function Home() {
           </ol>
 
           <h3 className="mt-14 text-2xl font-semibold text-navy">Ways to work together</h3>
-          <ul className="mt-6 grid gap-4 md:grid-cols-3">
+          <ul className="mt-6 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
             {engagements.map((engagement) => (
               <li key={engagement.name} className="border border-steel bg-white p-5">
                 <h4 className="text-lg font-semibold text-navy">{engagement.name}</h4>

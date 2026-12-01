@@ -59,19 +59,24 @@ export const services = [
  */
 export const engagements = [
   {
-    name: "Intro call",
+    name: "Consultations",
     detail:
-      "Intro calls are booked through Cal.com.",
+      "Focused working sessions on a specific problem: an architecture review, a build-versus-buy call, a technical due-diligence question, or a second opinion before a big decision. Booked as needed.",
   },
   {
     name: "Advisory retainer",
     detail:
-      "A monthly block of hours for ongoing technical leadership. The hours and the fee are quoted after the intro call.",
+      "A monthly block of hours for ongoing technical and strategic leadership, with regular office hours and on-call guidance between them. Hours and fee are set after the intro call.",
   },
   {
-    name: "Project",
+    name: "Work management and project oversight",
     detail:
-      "A fixed scope, milestones, and a fixed fee, usually two to eight weeks. You get a written proposal within three business days of the call.",
+      "Hands-on oversight of your team, contractors, or vendors: setting the plan, running reviews, tracking milestones, and making sure what gets built matches what was scoped.",
+  },
+  {
+    name: "Fixed-scope projects",
+    detail:
+      "A defined deliverable with milestones and a fixed fee, usually two to eight weeks. You get a written proposal within three business days of the intro call.",
   },
 ] as const
 
