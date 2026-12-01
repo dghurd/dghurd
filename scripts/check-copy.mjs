@@ -146,6 +146,60 @@ for (const file of walk(dist)) {
   }
 }
 
+const llmsFiles = ["llms.txt", "llms-full.txt"]
+for (const rel of llmsFiles) {
+  const file = path.join(dist, rel)
+  if (!fs.existsSync(file)) {
+    failures.push(`missing ${rel}`)
+    continue
+  }
+  const text = fs.readFileSync(file, "utf8")
+  if (!text.includes("Hurd & Co.")) failures.push(`${rel} is missing the practice name`)
+  if (!text.includes("https://dillonghurd.com/book")) failures.push(`${rel} is missing the book link`)
+  const grainHits = scan(file, grainOnMarketing)
+  if (grainHits.length) failures.push(`${rel} grain terms: ${grainHits.join(", ")}`)
+  if (publishedInbox.test(text)) failures.push(`${rel} publishes an email address`)
+}
+
+const robots = fs.readFileSync(path.join(dist, "robots.txt"), "utf8")
+for (const agent of ["Googlebot", "Bingbot", "GPTBot", "OAI-SearchBot", "ChatGPT-User", "PerplexityBot", "ClaudeBot", "Claude-SearchBot", "Google-Extended", "Applebot"]) {
+  if (!robots.includes(`User-agent: ${agent}`)) failures.push(`robots.txt is missing ${agent}`)
+}
+if (!robots.includes("Sitemap: https://dillonghurd.com/sitemap.xml")) {
+  failures.push("robots.txt is missing the sitemap")
+}
+
+const jsonLdPattern = /<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g
+const homeLd = [...home.matchAll(jsonLdPattern)].map((match) => JSON.parse(match[1]))
+const homeGraph = homeLd.flatMap((node) => node["@graph"] ?? [node])
+const homeTypes = homeGraph.flatMap((node) => [].concat(node["@type"] ?? []))
+for (const type of ["ProfessionalService", "Organization", "WebSite", "Person", "BreadcrumbList", "OfferCatalog", "Service"]) {
+  if (!homeTypes.includes(type) && !JSON.stringify(homeGraph).includes(`"${type}"`)) {
+    failures.push(`home JSON-LD is missing ${type}`)
+  }
+}
+const homeJson = JSON.stringify(homeGraph)
+if (!homeJson.includes("USDA")) failures.push("home JSON-LD is missing the USDA engagement")
+for (const banned of ["streetAddress", "postalCode", "telephone", "email"]) {
+  if (homeJson.includes(`"${banned}"`)) failures.push(`home JSON-LD includes ${banned}`)
+}
+if (/"price"\s*:/.test(homeJson)) failures.push("home JSON-LD includes a price")
+
+const aboutJson = [...about.matchAll(jsonLdPattern)]
+  .map((match) => match[1])
+  .join("\n")
+for (const url of [
+  "https://www.linkedin.com/in/dillon-g-hurd",
+  "https://scholar.google.com/citations?user=CdxiJikAAAAJ",
+  "https://orcid.org/0000-0003-3648-3262",
+  "https://github.com/dghurd",
+]) {
+  if (!aboutJson.includes(url)) failures.push(`about JSON-LD is missing ${url}`)
+}
+if (!aboutJson.includes("Dillon G. Hurd")) failures.push("about JSON-LD is missing the alternate name")
+if (!aboutJson.includes("Iowa State University")) failures.push("about JSON-LD is missing Iowa State")
+if (!aboutJson.includes("BreadcrumbList")) failures.push("about JSON-LD is missing a breadcrumb")
+
 const analytics = /google-analytics|googletagmanager|cloudflareinsights|plausible|gtag\(/i
 for (const rel of ["index.html", "about/index.html", "book/index.html"]) {
   if (analytics.test(fs.readFileSync(path.join(dist, rel), "utf8"))) {

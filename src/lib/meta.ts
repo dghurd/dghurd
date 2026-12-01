@@ -50,6 +50,8 @@ export function renderHeadTags(meta: PageMeta) {
     `<meta name="twitter:title" content="${escapeAttr(meta.title)}" />`,
     `<meta name="twitter:description" content="${escapeAttr(meta.description)}" />`,
     `<meta name="twitter:image" content="${image}" />`,
+    `<meta name="twitter:image:alt" content="Hurd &amp; Co." />`,
+    `<link rel="describedby" href="${SITE}/llms.txt" />`,
   ]
   if (meta.keywords) {
     tags.push(`<meta name="keywords" content="${escapeAttr(meta.keywords)}" />`)

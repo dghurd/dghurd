@@ -1,14 +1,24 @@
 import { ExternalLink } from "@/components/ExternalLink"
 import { PageMeta } from "@/components/PageMeta"
 import { Button } from "@/components/ui/button"
+import { pageJsonLd } from "@/content/schema"
 import { BOOKING_EMBED_URL, BOOKING_URL, EMBED_SCHEDULER, meeting, profiles } from "@/content/site"
 
+const bookTitle = "Book a 30-minute intro call | Hurd & Co."
+const bookDescription =
+  "Schedule a 30-minute intro call with Dillon Hurd at Hurd & Co. The call is on Google Meet and is booked through Cal.com."
+
 const bookMeta = {
-  title: "Book a call | Hurd & Co.",
-  description:
-    "Schedule a 30-minute intro call with Hurd & Co. Intro calls are booked through Cal.com.",
+  title: bookTitle,
+  description: bookDescription,
   path: "/book",
-  keywords: "Hurd & Co., book a call, intro call, engineering consulting",
+  keywords: "Hurd & Co., book a call, intro call, engineering consulting, Dillon Hurd",
+  jsonLd: pageJsonLd({
+    path: "/book",
+    name: "Book a call",
+    title: bookTitle,
+    description: bookDescription,
+  }),
 }
 
 const expectations = [

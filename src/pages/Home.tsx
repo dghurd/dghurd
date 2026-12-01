@@ -7,9 +7,9 @@ import { homeJsonLd } from "@/content/schema"
 import { audiences, engagements, goodFit, notAFit, proof, services, steps, whyHurd } from "@/content/site"
 
 const homeMeta = {
-  title: "Hurd & Co. | Engineering, Product, Strategy",
+  title: "Hurd & Co. | Engineering, Product, and Strategy Consulting",
   description:
-    "Hurd & Co. is senior engineering for companies that build real things. Hardware, software, and physics-informed AI with one Ph.D. engineer. Book a 30-minute intro call.",
+    "Hurd & Co. is Dillon Hurd's consulting practice for senior engineering, product, and strategy. Hardware, software, and physics-informed AI from one Ph.D. engineer. Book a 30-minute intro call.",
   path: "/",
   keywords:
     "Hurd & Co., engineering consulting, product development, physics-informed AI, connected products, Dillon Hurd",

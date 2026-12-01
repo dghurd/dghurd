@@ -11,19 +11,25 @@ import {
   tdrPlain,
   wPinnPlain,
 } from "@/content/bio"
-import { personJsonLd } from "@/content/schema"
+import { aboutJsonLd, personJsonLd } from "@/content/schema"
 import { profiles } from "@/content/site"
 import { GrainRelatedBlock, applyGrainSchema } from "@/grain/related"
 
+const aboutTitle = "Dillon Hurd, Ph.D. | Dillon G. Hurd"
+const aboutDescription =
+  "Dillon Hurd, Ph.D. (Dillon G. Hurd, Dillon Gene Hurd). Ph.D. in Chemical & Biological Engineering, Iowa State University. Inventor of the Wiener Physically-Informed Neural Network (W-PINN). Biography, research, and patents."
+
 const aboutMeta = {
-  title: "Dillon Hurd, Ph.D. | Dillon G. Hurd",
-  description:
-    "Dillon Hurd, Ph.D. (Dillon G. Hurd, Dillon Gene Hurd). Ph.D. in Chemical & Biological Engineering, Iowa State University. Inventor of the Wiener Physically-Informed Neural Network (W-PINN). Biography, research, and patents.",
+  title: aboutTitle,
+  description: aboutDescription,
   path: "/about",
   ogType: "profile" as const,
   keywords:
     "Dillon Hurd, Dillon G. Hurd, Dillon Gene Hurd, Dillon Hurd Ph.D., Dillon Hurd PhD, W-PINN, Iowa State University",
-  jsonLd: applyGrainSchema(personJsonLd(neutralDescription)),
+  jsonLd: aboutJsonLd(applyGrainSchema(personJsonLd(neutralDescription)), {
+    title: aboutTitle,
+    description: aboutDescription,
+  }),
 }
 
 export function About() {
@@ -41,7 +47,7 @@ export function About() {
             />
             <img
               src="/images/dillon-hurd-headshot.jpg"
-              alt="Dillon Hurd"
+              alt="Portrait of Dillon Hurd, Ph.D."
               width={800}
               height={800}
               {...{ fetchpriority: "high" }}

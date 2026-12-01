@@ -1,12 +1,22 @@
 import { Link } from "react-router-dom"
 import { ExternalLink } from "@/components/ExternalLink"
 import { PageMeta } from "@/components/PageMeta"
+import { pageJsonLd } from "@/content/schema"
+
+const privacyTitle = "Privacy policy | Hurd & Co."
+const privacyDescription =
+  "Privacy policy for dillonghurd.com. The site is static, with no analytics, accounts, or first-party cookies. Booking is handled by Cal.com."
 
 const privacyMeta = {
-  title: "Privacy | Hurd & Co.",
-  description:
-    "Privacy policy for dillonghurd.com. The site is static and does not collect information directly. Booking is handled by Cal.com.",
+  title: privacyTitle,
+  description: privacyDescription,
   path: "/privacy",
+  jsonLd: pageJsonLd({
+    path: "/privacy",
+    name: "Privacy",
+    title: privacyTitle,
+    description: privacyDescription,
+  }),
 }
 
 export function Privacy() {

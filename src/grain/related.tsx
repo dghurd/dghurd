@@ -73,17 +73,26 @@ export function GrainRelatedBlock() {
 
 type Schema = Record<string, unknown>
 
+function asList(value: unknown) {
+  if (Array.isArray(value)) return value
+  if (value) return [value]
+  return []
+}
+
 export function applyGrainSchema(schema: Schema): Schema {
   const knowsAbout = Array.isArray(schema.knowsAbout) ? schema.knowsAbout : []
   const subjectOf = Array.isArray(schema.subjectOf) ? schema.subjectOf : []
   return {
     ...schema,
-    jobTitle: "Chief Engineering & Technology Director",
-    worksFor: {
-      "@type": "Organization",
-      name: "Shivvers Technology & Innovation Group",
-      alternateName: "STIG",
-    },
+    jobTitle: [...asList(schema.jobTitle), "Chief Engineering & Technology Director"],
+    worksFor: [
+      ...asList(schema.worksFor),
+      {
+        "@type": "Organization",
+        name: "Shivvers Technology & Innovation Group",
+        alternateName: "STIG",
+      },
+    ],
     description: `${String(schema.description)} ${grainParagraphs.join(" ")}`,
     knowsAbout: [...knowsAbout, "grain drying", "APEX", "DRI-Stack"],
     subjectOf: [

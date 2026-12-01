@@ -1,11 +1,21 @@
 import { Link } from "react-router-dom"
 import { PageMeta } from "@/components/PageMeta"
+import { pageJsonLd } from "@/content/schema"
+
+const termsTitle = "Terms of use | Hurd & Co."
+const termsDescription =
+  "Terms for using the Hurd & Co. site. An intro call is not a project agreement. Later work starts under a separate written agreement."
 
 const termsMeta = {
-  title: "Terms | Hurd & Co.",
-  description:
-    "Terms for using the Hurd & Co. site. An intro call is not a project agreement. Later work starts under a separate written agreement.",
+  title: termsTitle,
+  description: termsDescription,
   path: "/terms",
+  jsonLd: pageJsonLd({
+    path: "/terms",
+    name: "Terms",
+    title: termsTitle,
+    description: termsDescription,
+  }),
 }
 
 export function Terms() {

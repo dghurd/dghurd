@@ -47,6 +47,23 @@ Production deployment, only after an explicit approval:
 npx wrangler pages deploy dist --project-name dillonghurd
 ```
 
+After that production deploy, tell IndexNow (Bing and the other participating engines) about the public URLs:
+
+```bash
+node scripts/indexnow.mjs --production
+```
+
+The key file is `public/b03071b0d7a20f323d1393107cf2557b.txt`. It must be reachable at `https://dillonghurd.com/b03071b0d7a20f323d1393107cf2557b.txt`. A 200 or 202 from IndexNow means the notice was accepted, not that the pages are indexed. Running the script without `--production` only prints the URL list.
+
+Search Console and Webmaster Tools are Dillon's to verify. This repo does not include a verification token.
+
+- Google Search Console: add the URL-prefix property `https://dillonghurd.com/`, verify it with a DNS TXT record or an HTML file Google gives you, then submit `https://dillonghurd.com/sitemap.xml`.
+- Bing Webmaster Tools: add the same site, or import it from Search Console, then submit the same sitemap.
+
+The Pages `_headers` file does not block crawlers. `robots.txt` allows Googlebot, Bingbot, Applebot, GPTBot, OAI-SearchBot, ChatGPT-User, PerplexityBot, ClaudeBot, Claude-SearchBot, Google-Extended, and the related user-triggered agents.
+
+Cloudflare's "Block AI bots" / AI Crawl Control setting is separate from `_headers`. On 1 December 2026 the dillonghurd.com zone had that protection disabled (`ai_bots_protection`, `ai_training`, `ai_search`, and `ai_user` were all `disabled`), and Cloudflare was not managing `robots.txt`. Leave it that way if ChatGPT, Claude, Perplexity, and Gemini should keep fetching the site. If someone later sets Block AI bots to On, those crawlers will be refused even though `robots.txt` allows them.
+
 
 
 
